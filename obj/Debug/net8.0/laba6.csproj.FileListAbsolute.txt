@@ -1,0 +1,14 @@
+D:\Hell\laba6\bin\Debug\net8.0\laba6.exe
+D:\Hell\laba6\bin\Debug\net8.0\laba6.deps.json
+D:\Hell\laba6\bin\Debug\net8.0\laba6.runtimeconfig.json
+D:\Hell\laba6\bin\Debug\net8.0\laba6.dll
+D:\Hell\laba6\bin\Debug\net8.0\laba6.pdb
+D:\Hell\laba6\obj\Debug\net8.0\laba6.GeneratedMSBuildEditorConfig.editorconfig
+D:\Hell\laba6\obj\Debug\net8.0\laba6.AssemblyInfoInputs.cache
+D:\Hell\laba6\obj\Debug\net8.0\laba6.AssemblyInfo.cs
+D:\Hell\laba6\obj\Debug\net8.0\laba6.csproj.CoreCompileInputs.cache
+D:\Hell\laba6\obj\Debug\net8.0\laba6.dll
+D:\Hell\laba6\obj\Debug\net8.0\refint\laba6.dll
+D:\Hell\laba6\obj\Debug\net8.0\laba6.pdb
+D:\Hell\laba6\obj\Debug\net8.0\laba6.genruntimeconfig.cache
+D:\Hell\laba6\obj\Debug\net8.0\ref\laba6.dll
